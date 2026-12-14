@@ -76,8 +76,8 @@ pero continuó inflexible.
 No quiso mandar a llamarme para que regresara,
 y yo no me atrevía a volver a menos que él quisiera.
 
-El pariente donde me fui a vivir era uno del pueblo llamado Cuáquero.
-Sus costumbres eran tan diferentes de las que yo estaba acostumbrada,
+El pariente con quien me fui a vivir era uno del pueblo llamado Cuáquero.
+Sus costumbres eran tan diferentes de aquellas a las que yo estaba acostumbrada,
 que la visita me resultó muy desagradable.
 Había sido criada en la forma de la iglesia de Inglaterra, y aunque, como dije,
 tenía una formación religiosa, aun así se me permitía cantar y bailar,
@@ -161,7 +161,7 @@ Acepté de inmediato y subimos a bordo, donde había otra joven dama, quien,
 como descubrí más adelante,
 era de una familia respetable y había sido llevada allí de la misma manera que yo.
 Me agradó pensar que iba a tener una compañera tan agradable en mi viaje.
-Mientras estábamos ocupadas conversando, mi guía tenía la intención de ir a tierra,
+Mientras estábamos ocupadas conversando, la mujer que me había llevado a bordo desembarcó,
 y cuando deseé bajar, me lo impidieron.
 Entonces me di cuenta de que había sido secuestrada.
 Me mantuvieron prisionera en el barco por tres semanas,
@@ -190,7 +190,7 @@ divulgué su criminal intención al capitán, quien se lo hizo saber a los ingle
 Al siguiente día nos dirigimos a la costa,
 pero cuando nos encontrábamos cerca de la caleta de Cork, bajamos velas y anclamos,
 bajo el pretexto de que el viento no nos permitía continuar nuestro curso.
-Se izó la pequeña embarcación y se invitó a los pasajeros a ir y divertirse en la costa.
+Se bajó el bote al agua y se invitó a los pasajeros a ir y divertirse en la costa.
 Junto con unos cuantos,
 el líder de la banda de los sirvientes irlandeses se fue a la orilla.
 Esto era todo lo que se deseaba.
@@ -217,8 +217,8 @@ El capitán encargó que se hiciera un contrato por servidumbre,
 y me amenazó con la cárcel si yo me rehusaba a firmarlo.
 Yo le dije que podía encontrar los medios para pagarle el costo de mi pasaje,
 sin tener que quedar atada.
-Pero respondió que yo debía escoger entre firmar el contrato que me había mostrado,
-o que el anterior que había firmado en Irlanda entraría en vigor.
+Pero respondió que yo debía firmar el contrato que me había mostrado
+o entraría en vigor el anterior que había firmado en Irlanda.
 En gran temor firmé el que me ofrecía;
 porque para entonces había descubierto el carácter de la mujer que me
 había inducido por primera vez a considerar la posibilidad de ir a América.
@@ -255,7 +255,7 @@ La veneración que había sentido en mi infancia por los hombres religiosos se h
 ahora los veía de una manera muy diferente.
 La casa de mi amo era un lugar común de descanso para el clero,
 y algunas veces los que venían desde lejos se alojaban donde él. Lo que
-noté en el comportamiento de estos hombres confirmaron mis opiniones ateas.
+noté en el comportamiento de estos hombres confirmó mis opiniones ateas.
 Ellos se entretenían por las noches jugando a las cartas y cantando,
 y momentos después elevaban oraciones y cantaban salmos al Dios Todopoderoso.
 A menudo decía para mí: "`Si hay un Dios, debe ser un Ser puro,
@@ -276,18 +276,18 @@ sino que simplemente ordenó que me desvistiera.
 Mi corazón estaba a punto de estallar.
 Hubiera estado dispuesta a renunciar a mi vida antes que sufrir tal desgracia.
 "`Si existe un Dios,`" dije,
-"`ten compasión en mirar a una de Tus más infelices criaturas y defiende mi causa;
+"`mira con compasión a una de Tus criaturas más infelices y defiende mi causa;
 porque Tú sabes que lo que he dicho es la verdad;`" y si no hubiera
 sido por un principio más noble del que era capaz mi amo,
 se lo hubiera hecho saber a su esposa.
 Luego, fijando mi mirada en mi cruel amo, le dije: "`Señor, si no tiene piedad de mí,
-por el bien de mi padre líbrame de esta vergüenza;`" (pues
+por el bien de mi padre líbreme de esta vergüenza;`" (pues
 él había oído de mis padres por muchas otras personas),
 "`y si cree que merezco tal castigo, entonces hágalo usted mismo.`"
 Se paseó de un lado a otro en la habitación,
 y luego le dijo al azotador que se fuera y volviera a lo suyo.
-Así me libré de ser golpeada; pero mi carácter sin embargo parecía estar perdido.
-Se dijeron muchas noticias de mí, que gracias a Dios no eran ciertas,
+Así me libré de ser golpeada; sin embargo, parecía haber perdido mi reputación.
+Se difundieron muchos rumores sobre mí, que gracias a Dios no eran ciertos,
 pero sufrí tanta crueldad que no la podía soportar;
 y estaba tentada a ponerle fin a mi miserable vida.
 Le presté atención a esa tentación, y con esa intención me dirigí al ático para ahorcarme.
@@ -306,7 +306,7 @@ había una mujer de aspecto piadoso sosteniendo con su mano derecha una lámpara
 Y con un semblante imponente, fijó su mirada sobre mí y me dijo:
 "`He sido enviada para decirte, que si te vuelves al Señor tu Dios, quien te ha creado,
 tendrá misericordia de ti y tu lámpara no se apagará en la oscuridad.`"
-Su lámpara se encendió entonces de manera extraordinaria,
+La llama de su lámpara se avivó entonces de manera extraordinaria,
 y me dejó. Entonces me desperté.
 
 Pero, ¡ay!
@@ -360,7 +360,7 @@ que en un corto tiempo, mi amor era sincero.
 Me propuse cumplir mi deber hacia Dios,
 y esperando llegar al conocimiento de Su voluntad por medio de las Escrituras,
 las leía con la determinación de seguir sus instrucciones.
-Cuánto más leía, más me inquietaba, sobre todo en lo referente al bautismo.
+Cuanto más leía, más me inquietaba, sobre todo en lo referente al bautismo.
 Tenía razones para creer que había sido rociada en mi infancia,
 porque cuando tenía trece años, fui "`confirmada`" por el obispo.
 Sin embargo, no podía encontrar ningún precedente de esta práctica en la Escritura.
@@ -376,7 +376,7 @@ No me uní a ellos en el sentido estricto,
 aunque comencé a pensar que el séptimo día era el verdadero día de reposo,
 y durante un tiempo lo guardé. Mi esposo no se opuso a esto,
 pues vio que mi amor hacia él crecía;
-y aún entonces no me negaba a cantar o a bailar cuando me lo pedía,
+y aun entonces no me negaba a cantar o a bailar cuando me lo pedía,
 aunque esta forma de entretenimiento no me producía tanta satisfacción como antes.
 
 Mi esposo y yo nos propusimos ir a Inglaterra, y para ello fuimos a Boston,
@@ -436,7 +436,7 @@ Pero la tentación de robar se volvió más fuerte que antes,
 y llevé el puñado de lino a mi habitación. Cuando llegué,
 el horror se apoderó de mí y con lágrimas clamé: "`Oh, Dios de misericordia,
 ¡ayúdame a abstenerme de esta acción tan vil!`"
-Luego puse el lino devuelta en su lugar y experimenté ese placer que solamente
+Luego puse el lino de vuelta en su lugar y experimenté ese placer que solamente
 puede ser conocido por los que han resistido una tentación.
 
 Como mi esposo consiguió otro trabajo más al norte de la isla,
@@ -511,7 +511,7 @@ sin embargo tuvo un efecto contrario en mí. Mientras estaba allí,
 un oficial llegó a convocar un jurado para el caso de un hombre que se había ahorcado,
 y al recibir esta información,
 me pareció escuchar una voz dentro de mí que se dirigía de esta manera:
-"`Tú serás las siguiente en tener un final similar;
+"`Tú serás la siguiente en tener un final similar;
 porque no eres digna de tener una muerte natural.`"
 
 Durante dos meses fui tentada diariamente a atentar contra mi vida,
@@ -528,10 +528,10 @@ Mi corazón se encontraba endurecido y mi vida era miserable;
 pero Dios en su infinita misericordia, libró mi alma de esta esclavitud.
 Una noche, estando en la cama lamentando mi condición, clamé: "`Oh mi Dios, te ruego,
 en Tu misericordia, mírame por amor a Cristo,
-quien ha prometido que toda clase de pecados y blasfemias serán perdonadas.
+quien ha prometido que toda clase de pecados y blasfemias será perdonada.
 Señor, si te place en tu gracia extender esta promesa hacia mí, una criatura indigna,
 que tiembla ante Ti, te obedeceré en todo lo que me ordenes.`"
-Mi corazón fue suavizado en un instante y fui consumida en un mar de lágrimas.
+Mi corazón fue suavizado en un instante y me deshice en un mar de lágrimas.
 Aborrecí mis ofensas pasadas y admiré las misericordias de mi Dios.
 Ahora podía esperar en Cristo mi Redentor y contemplarlo con un ojo de fe.
 Comprobé lo que había creído cuando el sacerdote me prestó su libro, es decir,
@@ -557,7 +557,7 @@ se aseguró de que cruzara el agua sin problemas,
 y luego regresó a casa.
 De camino me caí de mi caballo y fui incapaz de viajar por
 varios días. Me alojé en la casa de un honrado holandés,
-quien, junto con su esposa,
+y su esposa, quienes
 me brindaron la mejor atención y no quisieron recibir ninguna recompensa por la molestia.
 Los dejé sintiendo una profunda gratitud por su extraordinaria bondad,
 y me dijeron que si alguna vez volvía por ese camino, debía alojarme con ellos.
@@ -593,7 +593,7 @@ aunque a menudo me vi obligada a parar para dar rienda suelta a mis lágrimas.
 La plenitud de mi corazón produjo este involuntario clamor: "`Oh mi Dios,
 ¿si llego al conocimiento de Tu verdad, debo ser de la opinión de este autor,
 quien te ha buscado como lo he hecho yo?
-¿Debo unirme a este pueblo, al que hace tan sólo unas horas prefería a los papistas?
+¿Debo unirme a este pueblo? ¡Hace tan sólo unas horas prefería a los papistas antes que a ellos!
 Oh Dios de mi salvación y de mi vida,
 que has manifestado abundantemente Tu paciencia y
 tierna misericordia al redimirme del más bajo infierno,
@@ -631,7 +631,7 @@ aún fuera una extraña para ellos.
 Como respuesta, hay que tener en cuenta que mientras estuve allí,
 nunca leí ninguno de sus libros, ni fui a una sola reunión. Además,
 había escuchado tantos relatos de ellos que me hacían pensar,
-que de todas las sociedades religiosas, ellos eran la peor.
+que de todas las sociedades religiosas, la suya era la peor.
 Pero Aquel, que conocía la sinceridad de mi corazón,
 miró mi debilidad con compasión. Pronto se me permitió ver mi error
 y me fue mostrado que debía unirme a este pueblo.
@@ -695,7 +695,7 @@ ante lo cual zapateó y dijo: "`¡Preferiría haber oído que estaba muerta!
 Porque aunque la amo, si esto es verdad, entonces todo mi consuelo se ha ido.`"
 Después de cuatro meses sin verlo llegó donde yo estaba, y me levanté y le dije:
 "`Querido, me alegro de verte.`"^
-footnote:[En la década de 1600,
+footnote:[En el siglo XVII,
 se puso de moda (como un medio para mostrar honor o adulación),
 usar el "`usted`" o "`ustedes`" para dirigirse a las personas de mayor estatus social,
 mientras que el "`tú`" y "`ti`" estaban reservados para sirvientes, niños,
@@ -706,7 +706,7 @@ y el "`ustedes`" para dos o más.]
 Al oír que me dirigí a él con este lenguaje sencillo, se encendió en cólera y exclamó:
 "`¡El diablo tú, tú,
 tú! ¡No me hables así!`" Me esforcé por todos los medios para tranquilizarlo,
-y finalmente conseguí que estuviera en condiciones para hablar con mis parientes.
+y finalmente conseguí que estuviera en condiciones de hablar con mis parientes.
 En cuanto nos quedamos solos, me dijo:
 "`Veo que tus parientes Cuáqueros te han convertido en una.`"
 Le respondí que no lo habían hecho, lo cual era cierto.
@@ -844,21 +844,21 @@ dad de gracia.`"
 
 De camino a Freehold, llegando a Stony Brook,
 mi esposo se volvió hacia mí y me dijo burlonamente:
-"`Aquí está una de las sinagogas de satanás; ni te atrevas a correr a ella.
+"`Aquí está una de las sinagogas de Satanás; ni te atrevas a correr a ella.
 Espero verte curada de tu nueva religión.`" Un poco más adelante
 llegamos a un gran arroyo sobre el que no había puente,
 y al ser extraños en la zona no conocíamos ninguna forma de evitar atravesarlo.
 Él cargó con nuestra ropa, que llevábamos en bultos,
 y yo me quité mis zapatos y caminé por el agua en calcetines.
 Era el duodécimo mes; el clima estaba muy frío y había nieve en el suelo,
-pero el anhelo de mi corazón era que el Señor me santificara de
-todas mis aflicciones y que me diera paciencia para soportarlas.
+pero el anhelo de mi corazón era que el Señor santificara
+todas mis aflicciones para mi bien y que me diera paciencia para soportarlas.
 
 Tras haber caminado un poco más de un kilómetro,
 llegamos a una casa que resultó ser una especie de taberna.
-Mi esposo ordenó licor y yo tomé un poco de cidra caliente, que me hizo sentir muy mal;
+Mi esposo ordenó licor y yo tomé un poco de sidra caliente, que me hizo sentir muy mal;
 así que, después de haber caminado un poco más allá de la casa,
-me sentí muy débil como para seguir y me desmayé. "`¿Qué pasa ahora?`"
+me sentí demasiado débil para seguir y me desmayé. "`¿Qué pasa ahora?`"
 dijo mi esposo.
 "`¿Qué, estás borracha?
 ¿Dónde está tu religión ahora?`"
@@ -876,14 +876,14 @@ Debido a que el conductor fue incapaz de llevar a cabo su comisión,
 nos quedamos al cuidado de la carreta y de los caballos, y llegamos con ellos a Freehold.
 Mi esposo hubiera preferido que yo me quedara allí
 mientras él iba a dejar los caballos a salvo a casa;
-pero yo le dije que no, que ya que me había llevado por todo el país como una vagabunda,
-y que no me iba a quedar esperándolo.
+pero yo le dije que no, que, ya que me había llevado por todo el país como una vagabunda,
+no me iba a quedar esperándolo.
 Entonces fuimos juntos, y esa noche nos alojamos en la casa del dueño de la carreta.
 
 Al siguiente día, en nuestro regreso a Freehold,
-nos encontramos con un hombre que le dijo a mi esposo: "`Señor, ¿eres maestro?`"
+nos encontramos con un hombre que le dijo a mi esposo: "`Señor, ¿es usted maestro?`"
 Él le respondió: "`Sí.`" El extraño contestó:
-"`He venido a contarle de dos escuelas nuevas, a tres kilómetros de distancia,
+"`He venido a contarle de dos escuelas nuevas, separadas por unos tres kilómetros,
 que necesitan un maestro.`"
 Nunca supe cómo llegó a oír de nosotros esta persona
 pues justo habíamos llegado la noche anterior.
@@ -894,7 +894,7 @@ conspiración. Me volví a él y le dije:
 que espero que así sea, pues no soy consciente de haber hecho nada para perderlo.
 Esta es una oportunidad para estabilizarnos,
 y estoy dispuesta a hacer todo en mi poder para conseguir un medio de vida honrado.`"
-Después de una corta pausa, accedió ir con el joven.
+Después de una corta pausa, accedió a ir con el joven.
 Por el camino, llegamos a la casa de un valioso Amigo que era un predicador,
 aunque no lo sabíamos entonces.
 Me sorprendió ver a la gente comportarse tan amablemente con nosotros.
@@ -941,9 +941,9 @@ Aunque eres cercano para mí, y como debe ser con una esposa, te amo; sin embarg
 que es más cercano para mí que el mundo entero,
 me ha persuadido de que este es el camino por el cual debo andar.`"
 Luego añadí: "`Esta no es una pequeña cruz para mi propia voluntad;
-pero he entregado mi corazón y confío que Aquel que me ha pedido este acto de obediencia,
+pero he entregado mi corazón y confío en que Aquel que me ha pedido este acto de obediencia,
 me permitirá mantenerme firmemente dedicada a Su servicio por el resto de mi vida,
-y espero no ser una esposa peor por este motivo`". Mis palabras,
+y espero no ser una esposa peor por este motivo.`" Mis palabras,
 sin embargo, fueron inútiles, pues él continuó con una postura inflexible.
 Pero como en ese momento había puesto mi mano en el arado y había decidido no retroceder,
 me fui sin su permiso.
@@ -1008,7 +1008,7 @@ Si te niegas, Mi Espíritu no contenderá contigo para siempre.
 No temas, yo te daré una salida para todas tus dificultades,
 que serán muchas por amor a Mi nombre.
 Sé fiel, y te daré la corona de vida.`"
-En respuesta a estas palabras, le dije: "`Que se haga Tú voluntad, oh Dios.
+En respuesta a estas palabras, le dije: "`Que se haga Tu voluntad, oh Dios.
 Estoy en Tus manos, haz conmigo según Tu palabra.`"
 Luego me arrodillé y oré en la reunión.
 
@@ -1108,9 +1108,9 @@ En una ocasión, mientras estaba sentada en esa condición,
 le escuché decir a esos hombres:
 "`No puedo soportar por más tiempo afligir a mi pobre esposa de esta forma;
 porque sea lo que sea que piensen de ella, yo sé que es una buena mujer.`"
-Luego, llegó donde yo estaba y dijo: "`Entra mi amor, Dios te ha dado mucha paciencia.
+Luego, llegó donde yo estaba y dijo: "`Entra, mi amor, Dios te ha dado mucha paciencia.
 Voy a ponerle fin a esta práctica.`"
-Esa fue la última vez que ellos se sentaron por la noche.
+Esa fue la última vez que se quedaron bebiendo juntos por la noche.
 
 Mi esposo sugirió entonces que si él vivía en algún lugar
 donde no supieran que había sido tan duro con los Amigos,
@@ -1122,7 +1122,7 @@ que esperaba que hubieran sido para mi propio bien,
 y por ende deseaba que no se angustiara por ello.
 Según la medida de gracia recibida, hice lo que pude,
 tanto con mi ejemplo como con mis principios por su bien.
-Mi consejo fue que se quedara dónde estaba,
+Mi consejo fue que se quedara donde estaba,
 pues temía que flaqueara en sus buenos propósitos si se mudaba a otro pueblo.
 
 Nada de lo que dije sirvió. Al oír de un trabajo en Bordentown, fue allí,
@@ -1131,8 +1131,8 @@ Luego se fue para Mount Holly, donde nos establecimos.
 En poco tiempo, cada uno de nosotros estaba en una buena escuela,
 obtuvimos una casa bien amueblada, y nos podría haber ido muy bien.
 Nada parecía faltar para completar mi felicidad, excepto la conversión de mi esposo,
-que en seguida tuve razones para dudar que vería. Y,
-desgraciadamente resultó tal como me lo temía,
+que en seguida tuve razones para dudar que llegaría a ver. Y
+desgraciadamente, resultó tal como me lo temía,
 pues se entregó mucho a la bebida y se volvió peor que antes.
 
 El dolor fue de nuevo mi porción. Oraba pidiendo paciencia para soportar mis aflicciones,
@@ -1152,7 +1152,7 @@ como que creía que él estaba predestinado a la condenación,
 y que no le importaba cuán pronto lo matara Dios.
 Dije muy poco, hasta que al final, en la amargura de mi alma, oré con estas palabras:
 "`Dios, mira mis aflicciones, y líbrame de alguna manera u otra.`"
-Mi oración fue concedida, pero de manera tal, que pensé que terminaría con mi vida.
+Mi oración fue concedida, pero de manera tal, que pensé que podría acabar con mi vida.
 Mi esposo se fue a Burlington, donde se embriagó,
 y luego se enlistó como soldado raso para ir a Cuba, en el año de 1740.
 Había bebido muchas copas amargas, pero esta parecía la más amarga de todas.
@@ -1167,10 +1167,10 @@ Cuando su tropa se había preparado para entrar en combate, se negó a luchar.
 Como consecuencia fue azotado y llevado ante el general,
 el cual le preguntó por qué se había enlistado en
 el ejército si no estaba dispuesto a luchar.
-"`Lo hice,`" dijo, "`en una borrachera, cuando el diablo sacó lo mejor de mí.
+"`Lo hice,`" dijo, "`en una borrachera, cuando el diablo pudo más que yo.
 Pero ahora mi consciencia está convencida de que no debo luchar; y no lo haré,
 sufra lo que sufra.
-No tengo más que una sola vida, y la puedes tomar si así lo quieres,
+No tengo más que una sola vida, y la puede tomar si así lo quiere,
 porque nunca tomaré las armas.`"
 Él se apegó a esa resolución, pero debido al cruel trato que le dieron como consecuencia,
 quedó tan incapacitado, que el general lo envió al Hospital de Chelsea, cerca de Londres.
@@ -1194,8 +1194,8 @@ para el alma humilde todo lo amargo le es dulce.`"
 [.asterism]
 '''
 
-__El esposo de Elizabeth llevaba dos o tres años de haberse
-ausentado antes de que ella se enterara de su muerte.
+__El esposo de Elizabeth llevaba dos o tres años ausente
+cuando ella se enteró de su muerte.
 Le dejó casi 80 libras de deuda, que por ley, ella no estaba en la obligación de pagar.
 Sin embargo,
 debido a que muchos acreedores se quejaron y dijeron que no habrían
@@ -1222,8 +1222,8 @@ no me abandones, oh Señor de mi vida!`"
 En otra ocasión, encontrándose con dolor extremo, clamó: "`Señor, mírame.
 Que la paciencia, mi vieja compañera, no me abandone ahora.`"
 En un momento dijo: "`Me he esforzado por vivir sin una voluntad propia,
-y espero haber soportado mis aflicciones con un grado de templanza cristiana.`"
+y espero haber soportado mis aflicciones con un grado de fortaleza cristiana.`"
 Habiéndose debilitado durante varios días,
 partió de esta vida tranquilamente el 16 del quinto mes de 1755,
 a la edad de cuarenta y dos años,
-y fue sepultada en el cementerio de los Amigos en Ballybrunhill.__
+y fue sepultada en el cementerio de los Amigos en Ballybrumhill.__
